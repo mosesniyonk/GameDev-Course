@@ -1,0 +1,34 @@
+{
+  "arrow": {
+    "name": "Arrow Tower",
+    "cost": 50,
+    "range": 120,
+    "damage": 12,
+    "fireRate": 2.0,
+    "projectileSpeed": 420,
+    "color": "#4fc3f7",
+    "upgrade": { "cost": 60, "damage": 20, "range": 140 }
+  },
+  "cannon": {
+    "name": "Cannon",
+    "cost": 110,
+    "range": 100,
+    "damage": 40,
+    "fireRate": 0.6,
+    "projectileSpeed": 260,
+    "splashRadius": 48,
+    "color": "#ff8a65",
+    "upgrade": { "cost": 120, "damage": 70, "splashRadius": 64 }
+  },
+  "frost": {
+    "name": "Frost Tower",
+    "cost": 80,
+    "range": 90,
+    "damage": 4,
+    "fireRate": 1.0,
+    "projectileSpeed": 300,
+    "slow": { "factor": 0.5, "duration": 2.0 },
+    "color": "#b3e5fc",
+    "upgrade": { "cost": 90, "slow": { "factor": 0.35, "duration": 3.0 } }
+  }
+}

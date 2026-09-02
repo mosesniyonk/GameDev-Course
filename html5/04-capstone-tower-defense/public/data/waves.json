@@ -1,0 +1,34 @@
+[
+  { "delay": 6, "groups": [{ "type": "grunt", "count": 6, "interval": 1.0 }] },
+  { "delay": 8, "groups": [{ "type": "grunt", "count": 10, "interval": 0.8 }] },
+  {
+    "delay": 8,
+    "groups": [
+      { "type": "grunt", "count": 8, "interval": 0.8 },
+      { "type": "runner", "count": 5, "interval": 0.5 }
+    ]
+  },
+  { "delay": 10, "groups": [{ "type": "tank", "count": 3, "interval": 2.0 }] },
+  {
+    "delay": 10,
+    "groups": [
+      { "type": "runner", "count": 12, "interval": 0.4 },
+      { "type": "grunt", "count": 10, "interval": 0.7 }
+    ]
+  },
+  {
+    "delay": 12,
+    "groups": [
+      { "type": "tank", "count": 5, "interval": 1.5 },
+      { "type": "runner", "count": 8, "interval": 0.4 }
+    ]
+  },
+  {
+    "delay": 12,
+    "groups": [
+      { "type": "grunt", "count": 20, "interval": 0.5 },
+      { "type": "tank", "count": 4, "interval": 2.0 }
+    ]
+  },
+  { "delay": 15, "groups": [{ "type": "boss", "count": 1, "interval": 0 }, { "type": "runner", "count": 10, "interval": 0.3 }] }
+]

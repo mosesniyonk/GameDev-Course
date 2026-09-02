@@ -1,0 +1,43 @@
+# Glossary
+
+Short definitions of terms used across this course. Alphabetical.
+
+- **AABB** (axis-aligned bounding box): a rectangle that is not rotated. The simplest and fastest collision shape. Two AABBs overlap if they overlap on both the X and Y axis.
+- **Accumulator**: in a fixed-timestep loop, the leftover time not yet consumed by updates. See *fixed timestep*.
+- **Alpha** (interpolation): a value from 0 to 1 saying how far the render is between the previous and the next update.
+- **Asset**: any non-code file the game needs: image, sound, font, level data.
+- **A\***: a pathfinding algorithm that finds the shortest route on a grid or graph using a heuristic (usually distance to goal) to search smartly.
+- **Autoplay policy**: browser rule that blocks sound until the user has interacted with the page.
+- **Camera**: an offset subtracted from world positions when drawing, so a level larger than the screen can scroll.
+- **Canvas**: the HTML element you draw a game onto. Its `2d` context provides drawing functions.
+- **Collision detection**: figuring out *whether* two things overlap. **Collision resolution** is deciding what to do about it (push apart, bounce, destroy).
+- **Component** (ECS): a plain data object attached to an entity, e.g. `position`, `health`.
+- **Culling**: skipping the drawing of things that are off screen.
+- **Delta time (dt)**: seconds elapsed since the last update. Multiply speeds by it so movement is per second, not per frame.
+- **ECS** (entity-component-system): an architecture where entities are ids, components are data, and systems are functions that process all entities with certain components.
+- **Entity**: a "thing" in the game world: player, enemy, bullet. In ECS, just an id.
+- **Fixed timestep**: running game logic at a constant rate (e.g. 60 times per second) regardless of how fast frames are rendered.
+- **Frame**: one rendered picture. Frames per second (FPS) is how many are drawn each second.
+- **Game loop**: the cycle of read input, update state, render, repeat.
+- **GameObject** (Unity): the basic container in a Unity scene. Has a Transform and any number of Components.
+- **Hitbox**: the shape used for collision, often smaller than the visible sprite.
+- **HUD** (heads-up display): the score, lives, health bar, etc. drawn over the game.
+- **Interpolation (lerp)**: blending between two values: `a + (b - a) * t`. Used for smooth cameras, animations, and render interpolation.
+- **Juice**: polish effects (screen shake, particles, squash-and-stretch) that make actions feel satisfying.
+- **Object pool**: a pre-allocated set of reusable objects, to avoid creating garbage every frame.
+- **Parallax**: background layers scrolling at different speeds to fake depth.
+- **Particle**: a tiny short-lived sprite (dust, spark, smoke). Usually pooled.
+- **Prefab** (Unity): a saved, reusable GameObject template.
+- **Prototype**: an ugly, quick version of a game made to test whether the core idea is fun.
+- **requestAnimationFrame**: the browser API that calls your function right before the next repaint.
+- **Scene**: a self-contained screen or mode (menu, level, pause). In Unity, a saved collection of GameObjects.
+- **Scope**: how much you plan to build. The number one killer of beginner projects is too much of it.
+- **Spatial hash / partition**: dividing space into cells so you only check collisions between nearby things.
+- **Sprite**: a 2D image drawn in the game. A **sprite sheet** packs many sprites/frames into one image.
+- **State machine**: an object that is in exactly one of several named states, with rules for moving between them.
+- **System** (ECS): a function that updates all entities that have a particular set of components.
+- **Tick**: one execution of `update`. With a 60 Hz fixed timestep, a tick is 1/60 s.
+- **Tile / tilemap**: a level built from a grid of equal-sized square images.
+- **Vector**: a pair (or triple) of numbers representing position, direction or velocity.
+- **Velocity**: change of position per second; a vector.
+- **Viewport**: the visible region of the game world.

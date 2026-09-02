@@ -1,0 +1,6 @@
+{
+  "grunt": { "hp": 40, "speed": 60, "reward": 5, "radius": 12, "color": "#ef5350" },
+  "runner": { "hp": 20, "speed": 130, "reward": 7, "radius": 9, "color": "#ffca28" },
+  "tank": { "hp": 220, "speed": 35, "reward": 20, "radius": 16, "color": "#8d6e63" },
+  "boss": { "hp": 1200, "speed": 30, "reward": 100, "radius": 22, "color": "#7e57c2" }
+}
