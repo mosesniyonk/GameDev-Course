@@ -2,8 +2,6 @@
 
 Learn game development from scratch with a practical beginner path: **HTML5** first, then **Unity**. Playable projects, step-by-step rebuild guides, exercises, and a capstone at the end of every phase.
 
-**Play the HTML5 projects online:** https://mosesniyonk.github.io/GameDev-Course/html5/ (deployed from `main` by GitHub Actions)
-
 ## Who this is for
 
 - Beginners starting from zero in game development
@@ -77,8 +75,6 @@ See: [docs/02-unity-basics.md](docs/02-unity-basics.md)
 
 ```bash
 npm install
-npm run lint     # eslint
-npm test         # Playwright smoke test (needs: npx playwright install chromium)
 npm run serve    # http://localhost:4173/html5/
 
 cd html5/04-capstone-tower-defense
@@ -90,7 +86,3 @@ CI runs lint, the smoke test and the capstone build on every push and PR. GitHub
 ## Contributing resources
 
 Want to add better tutorials, exercises, or fix a project? See [docs/contributing.md](docs/contributing.md).
-
-## License
-
-[MIT](LICENSE). Course text and code are free to use, copy and adapt.
