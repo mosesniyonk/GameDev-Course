@@ -63,4 +63,6 @@ The top two items on your bugs/ideas list, and why you stopped here.
 Every asset that is not yours, with its license.
 ```
 
+Choosing for money or retention? Read [05-market-research.md](05-market-research.md) first.
+
 See also: [Capstones](capstones/README.md) for the graded projects that close each phase.
