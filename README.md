@@ -16,6 +16,7 @@ Learn game development from scratch with a practical beginner path: **HTML5** fi
 4. HTML5 advanced: [docs/04-html5-advanced.md](docs/04-html5-advanced.md) and the [Tower Defense capstone](html5/04-capstone-tower-defense/)
 5. Unity and C#: [docs/02-unity-basics.md](docs/02-unity-basics.md)
 6. Portfolio: [docs/capstones/portfolio-capstone.md](docs/capstones/portfolio-capstone.md)
+7. What to build next (market research + resources): [docs/05-market-research.md](docs/05-market-research.md)
 
 ## Repository layout
 
@@ -26,6 +27,7 @@ docs/
   02-unity-basics.md       Unity track overview, exercises, mistakes, resources
   03-project-ideas.md      ideas by level + README template
   04-html5-advanced.md     timestep interpolation, scenes, ECS, spatial hash, assets, audio, perf, shipping
+  05-market-research.md    what sells on web portals, 2D trends, monetization, sources
   glossary.md
   contributing.md
   capstones/               one graded project per phase
